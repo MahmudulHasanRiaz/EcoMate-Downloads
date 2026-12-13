@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T15:34:42.635759+00:00",
-  "commit": "59e66708f8bc7fd3eee40d41e4ea150e9f8d264a",
+  "generatedAt": "2026-12-13T15:49:30.956330+00:00",
+  "commit": "030516cbf25918424868a5dc460c641f48c5ff8c",
   "version": "1.0.5+11",
   "environment": "staging",
   "builds": [
@@ -10,9 +10,9 @@
       "platform": "android",
       "file": "EcoMate.apk",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate.apk",
-      "size": 78367801,
-      "sha256": "a3e3a04a08a0c35ae767c37a9c972522bc17454b7dfad38b043b1e1688c08d81",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 79629701,
+      "sha256": "2f085d2d38b5b7cdd44fdadf5c98a97474ae375dd95f046d3542a4a1a0adc2d9",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "ecomate",
@@ -20,9 +20,9 @@
       "platform": "ios",
       "file": "EcoMate-iOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-iOS.zip",
-      "size": 9782526,
-      "sha256": "f0e9f066c3063bef081b26b283912ca6e4cea7e8979a282cc826351742faaa5e",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 9970944,
+      "sha256": "fdc411028c63eca74c5b30cf2ccfbfb576b67e015d31657a489d98a6bfc98207",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "ecomate",
@@ -30,9 +30,9 @@
       "platform": "macos",
       "file": "EcoMate-macOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-macOS.zip",
-      "size": 23178055,
-      "sha256": "a8bd67cc7bf113fe8b34f14597a4bf8ab5f07da416128155e006e91bc5336ce2",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 23565989,
+      "sha256": "14d62a67fa713a60ec37e3b7d9d194ddf6d84292166b381954831347d384233a",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "ecomate",
@@ -40,9 +40,9 @@
       "platform": "web",
       "file": "EcoMate-Web.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Web.zip",
-      "size": 14370389,
-      "sha256": "c96e2f00156cb98011f6e152c0310fb40b7d1c51271e90c54ce77a63612fe5a7",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 14465934,
+      "sha256": "2a6445c9c78b256c9cb60e6e31dd944347227449e43397d2aad92507e002e808",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "ecomate",
@@ -50,9 +50,9 @@
       "platform": "windows",
       "file": "EcoMate-Windows.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Windows.zip",
-      "size": 14524702,
-      "sha256": "554b46bfb2baaffadd6d4a3d6ed580090961d840c9da9e1aa73e5e7b70d6006e",
-      "builtAt": "2026-12-13T15:34:42.635759+00:00"
+      "size": 14524705,
+      "sha256": "a2f8d857486f99b0453254bfd25af86db809582273947275d77db25fb13b2cfe",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "orders",
@@ -60,9 +60,9 @@
       "platform": "android",
       "file": "EcoMate-Order-Management.apk",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Order-Management.apk",
-      "size": 78367817,
-      "sha256": "7b2a1d29ae38cb9cabd718200720e1ad5122a20130a2e238cb5637d8f2a55c66",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 79629717,
+      "sha256": "eb830f861e81f95d1aeaa8740c69633e45d4e8cb185432f758be3f78dabc5ad6",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "orders",
@@ -70,9 +70,9 @@
       "platform": "ios",
       "file": "EcoMate-Order-Management-iOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Order-Management-iOS.zip",
-      "size": 9782686,
-      "sha256": "2d6eac53ff42b5458bfca6f4d3970aeccc031aed117ae66cde109eb5a2587d97",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 9971043,
+      "sha256": "45e5710474f80a8448dbb121225351db55a70980038bb08c6af2755b2c5d5077",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "orders",
@@ -80,9 +80,9 @@
       "platform": "macos",
       "file": "EcoMate-Order-Management-macOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Order-Management-macOS.zip",
-      "size": 23182688,
-      "sha256": "307a1d2d08dc833a5596575018b7cbcb6391154017e31995343b9c4581833d04",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 23570624,
+      "sha256": "304472a242f63cea189c4d825c83012cadc31aaa9b6eba0344d3bf3a929c438e",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "orders",
@@ -90,9 +90,9 @@
       "platform": "web",
       "file": "EcoMate-Order-Management-Web.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Order-Management-Web.zip",
-      "size": 14370411,
-      "sha256": "4b9e831ec499d1decf1b40a93934e4eef5e294579ecf244a39fcf238334a4d77",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 14465956,
+      "sha256": "3170da249eae25f1e850de2333be83018fcc23f6ed28367964776da174f0a895",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "orders",
@@ -100,9 +100,9 @@
       "platform": "windows",
       "file": "EcoMate-Order-Management-Windows.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Order-Management-Windows.zip",
-      "size": 14524906,
-      "sha256": "9cc2165f9b209e37426743edb9ca5aee3c590c3f3d3ac25a71ae466e73c311b6",
-      "builtAt": "2026-12-13T15:34:42.635759+00:00"
+      "size": 14524908,
+      "sha256": "9dd4cbecb24be144e0d8c75506d7f724eb7f4120ec34e9d2e202d507101dd6af",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "packing",
@@ -110,9 +110,9 @@
       "platform": "android",
       "file": "EcoMate-Packing.apk",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Packing.apk",
-      "size": 78367805,
-      "sha256": "bee672769c6ac76916605233eaef1ef0755bfef3f4f8fdfdb271b0da1b859567",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 79629705,
+      "sha256": "45dedf73733c4af7ad335b9c54265d40969eeaac3a7989ffb160e6866f7d3e45",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "packing",
@@ -120,9 +120,9 @@
       "platform": "ios",
       "file": "EcoMate-Packing-iOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Packing-iOS.zip",
-      "size": 9782211,
-      "sha256": "54df2166b4795185f860a7d254991b47cd5b43d04862941e4f8915a2355d0e30",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 9970877,
+      "sha256": "ce5ee19f2e91a8c187e10c45f7bcf40f39fc1c810be3f4667d9d6376ffca8121",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "packing",
@@ -130,9 +130,9 @@
       "platform": "macos",
       "file": "EcoMate-Packing-macOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Packing-macOS.zip",
-      "size": 23180111,
-      "sha256": "9f73a08b021c6bc298e2a01e4beac2a38e6ec0cbe19f36da2d570308ff7be92d",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 23566483,
+      "sha256": "8c403e271e292d52e26b5a612848eea8238c2232134adb58de58d8fee4e53d9e",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "packing",
@@ -140,9 +140,9 @@
       "platform": "web",
       "file": "EcoMate-Packing-Web.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Packing-Web.zip",
-      "size": 14370367,
-      "sha256": "fcc9c3e676e6e81d7ebbbe413d3fa85218487bc41692b8a250ad196bd8509633",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 14465910,
+      "sha256": "52dfc881508d0c04a54a6e9aa0ad6333085fbe2b66b58581c3b5dc2be23b6971",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "packing",
@@ -150,9 +150,9 @@
       "platform": "windows",
       "file": "EcoMate-Packing-Windows.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Packing-Windows.zip",
-      "size": 14524506,
-      "sha256": "111b83b5b8aad6a3f287ff2a426e30e64f67359694dc7d46080f0ee7120ac64b",
-      "builtAt": "2026-12-13T15:34:42.635759+00:00"
+      "size": 14524511,
+      "sha256": "b84ff10ebc5c26ba124dfbdb65b0134eea8d2402ee41fb22d9f2039d6eb0b603",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "pos",
@@ -160,9 +160,9 @@
       "platform": "android",
       "file": "EcoMate-POS.apk",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-POS.apk",
-      "size": 78367801,
-      "sha256": "ddf3f4476a05b4e01fc99ceb564527654bd2f084c326e860799607a8ce863f1d",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 79629701,
+      "sha256": "7d8f762e1d086bb68768bb817b9ad51511de31a1b6f6702a308d2b42fd0ef09f",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "pos",
@@ -170,9 +170,9 @@
       "platform": "ios",
       "file": "EcoMate-POS-iOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-POS-iOS.zip",
-      "size": 9782752,
-      "sha256": "8dcc0e668887278a759f3e58a17ce94151e2dfbb627bb24861298e502746dfce",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 9970999,
+      "sha256": "097ecfe73b0dbb9b1e1b81e9ff1f3c4f1997b9ced152a4b8c918adb9d78174d2",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "pos",
@@ -180,9 +180,9 @@
       "platform": "macos",
       "file": "EcoMate-POS-macOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-POS-macOS.zip",
-      "size": 23179344,
-      "sha256": "04818169ad6bd58cb87eb394d70bc984992342a05d4dcdabc89054f4d5dd6bd2",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 23567100,
+      "sha256": "f5c5b2748749df0e08225e45a1fae7dd67a203ba6daa095f84c198ed4414f069",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "pos",
@@ -190,9 +190,9 @@
       "platform": "web",
       "file": "EcoMate-POS-Web.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-POS-Web.zip",
-      "size": 14370387,
-      "sha256": "12748fccfefdf00bedf1c74058653406629bfad0c29fe385ca4f2359be2042a0",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 14465934,
+      "sha256": "41652b212843ed7234e58617e9a1b86394d8412fd2922b13d1807fa9f23bf8e8",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     },
     {
       "app": "pos",
@@ -201,8 +201,8 @@
       "file": "EcoMate-POS-Windows.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-POS-Windows.zip",
       "size": 14524919,
-      "sha256": "81ca4c45a6ca59c559fd9cb5cf4d96ccb3fa726cfabe3d79a9f6beecae68a409",
-      "builtAt": "2026-12-13T15:34:42.635759+00:00"
+      "sha256": "7baca3f82070a88a41faa1f8ed54b93eba38effe11575fb49a036be222b3fd35",
+      "builtAt": "2026-12-13T15:49:30.956330+00:00"
     }
   ]
 }
