@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T13:05:09.149381+00:00",
-  "commit": "0b592fc55850568dc77767c056a46f856609b979",
-  "version": "1.0.3+9",
+  "generatedAt": "2026-12-13T13:30:17.533130+00:00",
+  "commit": "f11729dfe20b6664b976293e810559ed3a3f446d",
+  "version": "1.0.4+10",
   "environment": "staging",
   "builds": [
     {
@@ -30,9 +30,9 @@
       "platform": "macos",
       "file": "EcoMate-macOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-macOS.zip",
-      "size": 23157875,
-      "sha256": "ea1b29707590c86f8b26a956955d7163bc5668de9c555a2486bc7fc72a847a39",
-      "builtAt": "2026-12-13T13:05:09.149381+00:00"
+      "size": 23177812,
+      "sha256": "8fa5bc4719d4f86b560fef2d2090ed36dce934d5a8885add889f9cecbfb474fd",
+      "builtAt": "2026-12-13T13:30:17.533130+00:00"
     },
     {
       "app": "ecomate",
@@ -80,9 +80,9 @@
       "platform": "macos",
       "file": "EcoMate-Order-Management-macOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Order-Management-macOS.zip",
-      "size": 23162455,
-      "sha256": "b8b9592400c675bc6e16d736714c4696cb5cc8a2b1a8f6815db4c9aad04320c9",
-      "builtAt": "2026-12-13T13:05:09.149381+00:00"
+      "size": 23182386,
+      "sha256": "4849713c26eea10b0393566b18735d7f3b4eb8f50f90de96b9e77eb8a11f63fd",
+      "builtAt": "2026-12-13T13:30:17.533130+00:00"
     },
     {
       "app": "orders",
@@ -130,9 +130,9 @@
       "platform": "macos",
       "file": "EcoMate-Packing-macOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Packing-macOS.zip",
-      "size": 23160664,
-      "sha256": "def1aab73ac99708fca071f5f64330bd3862d490a8a85c3a6981df416a430011",
-      "builtAt": "2026-12-13T13:05:09.149381+00:00"
+      "size": 23180459,
+      "sha256": "3199f7742c573fadc1bb02ef821c9c45817ccf22de1d3c2daefdc558e7c016e8",
+      "builtAt": "2026-12-13T13:30:17.533130+00:00"
     },
     {
       "app": "packing",
@@ -180,9 +180,9 @@
       "platform": "macos",
       "file": "EcoMate-POS-macOS.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-POS-macOS.zip",
-      "size": 23158929,
-      "sha256": "a8f4c6c2f4fb1e73ab12f698a0bf0773efe9d7af71e304e88a085ff281d095ac",
-      "builtAt": "2026-12-13T13:05:09.149381+00:00"
+      "size": 23178970,
+      "sha256": "31872b3eb560fadba15fcdaba99e06643a9418a9ba6d649327398705958fde11",
+      "builtAt": "2026-12-13T13:30:17.533130+00:00"
     },
     {
       "app": "pos",
