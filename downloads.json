@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T13:42:59.089233+00:00",
-  "commit": "232cc95f18712130ed8c0468298d2482f279722e",
-  "version": "1.0.4+10",
+  "generatedAt": "2026-12-13T15:34:42.635759+00:00",
+  "commit": "59e66708f8bc7fd3eee40d41e4ea150e9f8d264a",
+  "version": "1.0.5+11",
   "environment": "staging",
   "builds": [
     {
@@ -50,9 +50,9 @@
       "platform": "windows",
       "file": "EcoMate-Windows.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Windows.zip",
-      "size": 14311346,
-      "sha256": "2548962b040e41a1f484850f936e43ef11cf0131b6d4923f7a2afd3ae0f7a263",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 14524702,
+      "sha256": "554b46bfb2baaffadd6d4a3d6ed580090961d840c9da9e1aa73e5e7b70d6006e",
+      "builtAt": "2026-12-13T15:34:42.635759+00:00"
     },
     {
       "app": "orders",
@@ -100,9 +100,9 @@
       "platform": "windows",
       "file": "EcoMate-Order-Management-Windows.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Order-Management-Windows.zip",
-      "size": 14311516,
-      "sha256": "0810612cbd4540a99f8e520ceb565470a512d5fdc0b6e1fdf1375328d7a6907c",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 14524906,
+      "sha256": "9cc2165f9b209e37426743edb9ca5aee3c590c3f3d3ac25a71ae466e73c311b6",
+      "builtAt": "2026-12-13T15:34:42.635759+00:00"
     },
     {
       "app": "packing",
@@ -150,9 +150,9 @@
       "platform": "windows",
       "file": "EcoMate-Packing-Windows.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-Packing-Windows.zip",
-      "size": 14311456,
-      "sha256": "e89f8c89daf914111b3d7b664702ffee36b276c0aa233b5bac6c69f10a64c281",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 14524506,
+      "sha256": "111b83b5b8aad6a3f287ff2a426e30e64f67359694dc7d46080f0ee7120ac64b",
+      "builtAt": "2026-12-13T15:34:42.635759+00:00"
     },
     {
       "app": "pos",
@@ -200,9 +200,9 @@
       "platform": "windows",
       "file": "EcoMate-POS-Windows.zip",
       "url": "https://github.com/MahmudulHasanRiaz/EcoMate-Downloads/releases/download/app-latest/EcoMate-POS-Windows.zip",
-      "size": 14311583,
-      "sha256": "41f50484f2635f9a12848c5e634521c6045ae8f183761892cf1a7b446c3b27de",
-      "builtAt": "2026-12-13T13:42:59.089233+00:00"
+      "size": 14524919,
+      "sha256": "81ca4c45a6ca59c559fd9cb5cf4d96ccb3fa726cfabe3d79a9f6beecae68a409",
+      "builtAt": "2026-12-13T15:34:42.635759+00:00"
     }
   ]
 }
